@@ -1,0 +1,13 @@
+{
+  "name": "claude-autopilot",
+  "owner": {
+    "name": "haroonahmad12"
+  },
+  "plugins": [
+    {
+      "name": "autopilot",
+      "source": "./",
+      "description": "Manager session that runs worker, reviewer and E2E tester agents per ticket and opens stacked draft PRs."
+    }
+  ]
+}
