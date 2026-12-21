@@ -7,7 +7,7 @@
     {
       "name": "autopilot",
       "source": "./",
-      "description": "Manager session that runs worker, reviewer and E2E tester agents per ticket and opens stacked draft PRs."
+      "description": "Manager session that runs worker, reviewer and E2E tester agents per task and opens stacked draft PRs."
     }
   ]
 }

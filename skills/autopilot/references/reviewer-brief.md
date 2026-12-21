@@ -3,11 +3,12 @@
 Always a NEW agent. Read-only. Give it the code and the requirements, never the worker's conclusions or your opinion.
 
 ```
-Review the change in <worktree path> (branch <branch>, base <base SHA>; uncommitted, or the full diff against the base for a takeover) for ticket <ID> "<title>".
+Review the change in <worktree path> (branch <branch>, base <base SHA>; uncommitted, or the full diff against the base for a takeover) for task <ID> "<title>".
 Read-only: do not edit, commit or run anything that writes to the repo.
 
 Purpose: <one or two sentences>
-Requirements: the PRD Acceptance Criteria and the spec Implementation Details (<spec URL>), or the ticket's Decisions block, plus <the confirmed list from the worker brief>
+Requirements: the task file <absolute path to the task file>: the PRD Acceptance Criteria and the spec Implementation Details,
+or the Decisions block, plus <the confirmed list from the worker brief>
 Out of scope: <list>
 Repo rules to check against: the "Generated code" and "Repo rules" sections of <absolute path to the repo profile>,
 plus the repo's AGENTS.md / CLAUDE.md, CONTEXT.md and ADRs <list relevant>.
@@ -17,7 +18,7 @@ Check these risks first:
 - <guarantees of lower-PR code this change touches: list them>
 
 Earlier rounds (do not re-argue these):
-- <finding>: FIXED in <file:line> | ACCEPTED (<reason>) | DEFERRED to <ticket> | DROPPED (<worker's evidence>)
+- <finding>: FIXED in <file:line> | ACCEPTED (<reason>) | DEFERRED to <task> | DROPPED (<worker's evidence>)
 
 Disputed, to settle (judge from the code, both sides given):
 - <finding>: reviewer said <claim>; worker says <counter-evidence>. Answer CONFIRMED with failure steps, or REFUTED.

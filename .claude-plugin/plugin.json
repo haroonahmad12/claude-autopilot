@@ -1,6 +1,6 @@
 {
   "name": "autopilot",
   "version": "1.0.0",
-  "description": "Run a Claude Code session as the manager of a ticket or a stack of tickets: a worker agent builds each ticket in its own worktree, a fresh reviewer and an E2E tester check it every round, and the worker opens a stacked draft PR when both are clean.",
+  "description": "Run a Claude Code session as the manager of a task or a stack of tasks: a worker agent builds each task in its own worktree, a fresh reviewer and an E2E tester check it every round, and the worker opens a stacked draft PR when both are clean.",
   "keywords": ["agents", "worktree", "stacked-prs", "code-review", "e2e", "manager"]
 }

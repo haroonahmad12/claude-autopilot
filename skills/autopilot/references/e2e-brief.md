@@ -3,7 +3,7 @@
 Read-only for the repo. Reuse scripts from earlier testers: give the path.
 
 ```
-Test ticket <ID> "<title>" end to end in the worktree <worktree path>.
+Test task <ID> "<title>" end to end in the worktree <worktree path>.
 Do not edit, commit or stash anything in the repo. Scripts go in <scratch dir for this stack>.
 Earlier scripts to reuse: <path or "none">.
 
@@ -13,7 +13,7 @@ A generic Playwright driver is in <skill dir>/e2e-kit/. Copy it to your scratch 
 
 Setup:
 - Start the dev server from the worktree on a free port. Note its PID. Kill only that PID when done.
-- Flags for this ticket: <flag values, or "real environment values">.
+- Flags for this task: <flag values, or "real environment values">.
 - Accounts: <which test accounts from the profile>. Never type a password into the user's own browser yourself.
 - If a step needs something only the user can do (a login wall or basic-auth prompt in the user's browser,
   a missing credential, a 2FA code), stop that step and report it as NEEDS-USER with exactly what you need.
@@ -24,7 +24,7 @@ Setup:
 - Cookie, header or flag needed: <value>. Check it is set before you trust a result.
 
 Checks (report each as PASS / FAIL / NEEDS-USER / BLOCKED with evidence; BLOCKED only for things no human can unblock now).
-Cover every user-visible Acceptance Criterion in the PRD at least once:
+Cover every user-visible Acceptance Criterion in the task file (<absolute path>) at least once:
 1. <check, with the expected result and how to prove it on the backend: request, response, stored value>
 2. ...
 N. Run the related existing E2E specs: <spec paths>.
